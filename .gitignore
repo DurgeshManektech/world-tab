@@ -1,0 +1,8 @@
+# private signing keys and local backups must never be committed
+*.pem
+*.key
+world-tab-backup*.json
+WorldTab-Backups/
+node_modules/
+.DS_Store
+Thumbs.db
